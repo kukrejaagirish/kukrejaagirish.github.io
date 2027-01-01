@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Girish Ramesh Kukreja (GK) — Cybersecurity Researcher</title>
+  <meta name="description" content="3D Cybersecurity Researcher portfolio of Girish Ramesh Kukreja (GK). MCP & Agentic AI Security, CI/CD Supply Chain, SOC Automation, gk-lang, GHOST OS, and IEEE Research." />
+  <meta property="og:title" content="Girish Ramesh Kukreja (GK) — Cybersecurity Researcher" />
+  <meta property="og:description" content="MCP & Agentic AI Security, CI/CD Supply Chain, SOC Automation, gk-lang, GHOST OS, A.S.T.R.A., and IEEE Research." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/244449946?v=4" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#03070b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="boot-screen" class="boot-screen" aria-hidden="true">
+    <div class="boot-panel">
+      <div class="boot-header">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="boot-title">GK://KERNEL_INIT_v2.7</span>
+      </div>
+      <div id="boot-log" class="boot-log"></div>
+      <div class="boot-bar-wrap"><div id="boot-bar" class="boot-bar"></div></div>
+      <button id="boot-skip" class="boot-skip" type="button">[SKIP]</button>
+    </div>
+  </div>
+
+  <canvas id="bg-matrix" class="bg-canvas matrix-canvas" aria-hidden="true"></canvas>
+  <canvas id="bg-webgl" class="bg-canvas webgl-canvas" aria-hidden="true"></canvas>
+  <div class="scanline-overlay" aria-hidden="true"></div>
+  <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand"><span class="brand-glyph">&gt;_</span><span class="brand-text">GK<span class="accent">://</span>SEC</span></a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#flagship">Flagship</a>
+        <a href="#arsenal">Arsenal</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#dossier">Dossier</a>
+        <a href="#certs">Certs</a>
+        <a href="#comms">Comms</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="status-pill" title="Available for remote full-time cybersecurity roles from February 2027"><span class="pulse-dot"></span><span>FEB 2027</span></span>
+        <button id="fx-toggle" class="icon-btn" type="button" title="Toggle Threat Mode / Pulse">FX</button>
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Toggle Menu">≡</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="tag-bracket">[</span> <span>CYBERSECURITY RESEARCHER // THANE, INDIA</span> <span class="tag-bracket">]</span></div>
+          <h1>Girish Ramesh <span class="accent-grad">Kukreja</span></h1>
+          <div class="typing-line"><span class="prompt">$</span><span id="typed-role"></span><span class="cursor">_</span></div>
+          <p class="hero-desc">
+            Building open-source defense engines for <strong>agentic AI &amp; MCP ecosystems</strong>,
+            CI/CD supply chains, autonomous SOC triage, and reverse engineering. Creator of
+            <strong>gk-lang</strong>, <strong>GHOST OS</strong>, and <strong>A.S.T.R.A.</strong>
+            Published IEEE researcher on Zenodo.
+          </p>
+          <div class="hero-cta">
+            <a href="#arsenal" class="btn btn-primary"><span>Explore Arsenal</span><span>→</span></a>
+            <a href="https://kukrejaagirish.github.io/gk/playground.html" target="_blank" rel="noopener" class="btn btn-cyan"><span>Try gk-lang Live</span></a>
+            <a href="https://zenodo.org/records/25284512" target="_blank" rel="noopener" class="btn btn-ghost"><span>IEEE Paper</span></a>
+            <a href="#terminal" class="btn btn-ghost"><span>Terminal</span></a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card"><div class="stat-num">42</div><div class="stat-label">Public Repos</div></div>
+            <div class="stat-card"><div class="stat-num">28+</div><div class="stat-label">Security Tools</div></div>
+            <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">Glama MCPs</div></div>
+            <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">IEEE Paper</div></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="holo-frame tilt-card" data-tilt>
+            <div class="holo-ring ring-outer"></div>
+            <div class="holo-ring ring-inner"></div>
+            <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+            <div class="photo-viewport">
+              <img id="hero-photo" src="https://avatars.githubusercontent.com/u/244449946?v=4" alt="Girish Ramesh Kukreja — Cybersecurity Researcher" loading="eager" />
+              <div class="photo-scan"></div>
+              <div class="photo-tint"></div>
+            </div>
+            <div class="holo-hud-top">
+              <span class="hud-chip">ID: GK_2002</span>
+              <span class="hud-chip live">● ONLINE</span>
+            </div>
+            <div class="holo-hud-bottom">
+              <div class="hud-name">GIRISH KUKREJA</div>
+              <div class="hud-meta">MCP • SOC • APPSEC • RE</div>
+              <div class="hud-tags"><span>OPSWAT ICIP</span><span>ANTHROPIC MCP</span><span>THANE, IN</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#flagship" class="scroll-hint" aria-label="Scroll to Flagship Research"><span class="scroll-line"></span><span>SCROLL</span></a>
+    </section>
+
+    <section id="flagship" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 01 // FLAGSHIP SYSTEMS ]</div>
+          <h2>Featured <span class="accent">Research &amp; Builds</span></h2>
+          <p class="section-sub">Core open-source systems built from first principles, benchmarked, tested, and published.</p>
+        </div>
+        <div class="flagship-grid">
+          <article class="flag-card tilt-card featured-green" data-tilt>
+            <div class="flag-top"><span class="badge green">LANGUAGE // PYPI</span><span class="ver">v0.2.1</span></div>
+            <h3>gk (gk-lang)</h3>
+            <p>Minimalist, security-first programming language with runtime taint tracking, capability gates, recursive container taint checks, inter-procedural static analysis (<code>gk check</code>), and C ABI bridge for C/C++/Rust/Python/R.</p>
+            <ul class="flag-metrics"><li>28/28 unit tests passing</li><li>Sigstore-attested PyPI package</li><li>Interactive Pyodide playground</li></ul>
+            <div class="flag-links">
+              <a href="https://kukrejaagirish.github.io/gk/playground.html" target="_blank" rel="noopener" class="chip-link primary">Live Playground ↗</a>
+              <a href="https://github.com/kukrejaagirish/gk" target="_blank" rel="noopener" class="chip-link">GitHub</a>
+              <a href="https://pypi.org/project/gk-lang/" target="_blank" rel="noopener" class="chip-link">PyPI</a>
+            </div>
+          </article>
+          <article class="flag-card tilt-card featured-cyan" data-tilt>
+            <div class="flag-top"><span class="badge cyan">IEEE PAPER // ZENODO</span><span class="ver">DOI</span></div>
+            <h3>MCP Security Research</h3>
+            <p>2-page IEEE two-column research paper on securing agentic AI &amp; Model Context Protocol ecosystems, analyzing SHURI, A.E.G.I.S., and L.O.K.I. with 18/18 unit tests and 200-iteration latency benchmarks.</p>
+            <ul class="flag-metrics"><li>DOI: 10.5281/zenodo.25284512</li><li>Unicode stego &amp; prompt injection</li><li>Zenodo &amp; Hashnode</li></ul>
+            <div class="flag-links">
+              <a href="https://zenodo.org/records/25284512" target="_blank" rel="noopener" class="chip-link primary">Read on Zenodo ↗</a>
+              <a href="https://github.com/kukrejaagirish/mcp-security-research" target="_blank" rel="noopener" class="chip-link">GitHub</a>
+              <a href="https://girishkukreja.hashnode.dev/hidden-unicode-in-cursorrules-poisoned-mcp-servers-and-shadow-ai-securing-agentic-ai-workflows" target="_blank" rel="noopener" class="chip-link">Hashnode</a>
+            </div>
+          </article>
+          <article class="flag-card tilt-card featured-purple" data-tilt>
+            <div class="flag-top"><span class="badge purple">SECURITY DISTRO // LINUX</span><span class="ver">v0.5</span></div>
+            <h3>GHOST OS</h3>
+            <p>Lightweight Debian 13 (Trixie, kernel 6.12) + Openbox security distro built for privacy &amp; red/blue operations. Ships with 28 <code>ghost-*</code> utilities, Tor fail-closed Ghost Mode, MAC randomization, and panic RAM wipe.</p>
+            <ul class="flag-metrics"><li>~311 MiB idle RAM</li><li>Encrypted USB persistence</li><li>QEMU-tested ISO (GPL-3.0)</li></ul>
+            <div class="flag-links">
+              <a href="https://github.com/kukrejaagirish/ghost-os" target="_blank" rel="noopener" class="chip-link primary">GitHub Release ↗</a>
+              <a href="https://lnkd.in/p/dAVdjmA8" target="_blank" rel="noopener" class="chip-link">LinkedIn Demo</a>
+            </div>
+          </article>
+          <article class="flag-card tilt-card featured-red" data-tilt>
+            <div class="flag-top"><span class="badge red">REVERSE ENG // SATCOM</span><span class="ver">v1.0.0</span></div>
+            <h3>A.S.T.R.A.</h3>
+            <p>SpaceX Starlink User Terminal Reverse-Engineering &amp; Protocol Auditor in zero-dependency Python 3. Dissects <code>SlateHeader</code> UDP IPC frames, audits gRPC Device surfaces, and inspects <code>sxverity</code> firmware integrity.</p>
+            <ul class="flag-metrics"><li>251-case mutation fuzzer</li><li>100/100 Grade A+ &amp; 10/10 tests</li><li>Reed-Solomon ECC checks</li></ul>
+            <div class="flag-links">
+              <a href="https://github.com/kukrejaagirish/astra-starlink-re" target="_blank" rel="noopener" class="chip-link primary">GitHub ↗</a>
+              <a href="https://girishkukreja.hashnode.dev/your-satellite-dish-exposes-unauthenticated-grpc-reboot-and-reset-calls-on-the-lan-reverse-engineering-starlink-ut-internals-with-a-s-t-r-a" target="_blank" rel="noopener" class="chip-link">Hashnode</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="arsenal" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 02 // COMPLETE ARSENAL ]</div>
+          <h2>Security Engines &amp; <span class="accent">Projects</span></h2>
+          <p class="section-sub">Filter by domain or search any engine, standard, or tech stack.</p>
+        </div>
+        <div class="arsenal-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button">ALL</button>
+            <button class="filter-btn" data-filter="ai-mcp" type="button">AI / MCP</button>
+            <button class="filter-btn" data-filter="soc-dfir" type="button">SOC / DFIR</button>
+            <button class="filter-btn" data-filter="cloud-api" type="button">CLOUD / API</button>
+            <button class="filter-btn" data-filter="red-re" type="button">RED TEAM / RE</button>
+            <button class="filter-btn" data-filter="apps" type="button">APPS</button>
+          </div>
+          <div class="search-wrap">
+            <span class="search-icon">/</span>
+            <input id="project-search" type="search" placeholder="Search SHURI, OWASP, K8s, MCP..." aria-label="Search projects" />
+          </div>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+        <div id="projects-empty" class="projects-empty" hidden>No matching modules found. Try clearing the search filter.</div>
+      </div>
+    </section>
+
+    <section id="terminal" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 03 // INTERACTIVE SHELL ]</div>
+          <h2>Cyber <span class="accent">Terminal</span></h2>
+          <p class="section-sub">Run commands directly or tap a quick payload below.</p>
+        </div>
+        <div class="terminal-window">
+          <div class="terminal-bar">
+            <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div class="terminal-title">gk@ghost-os: ~/portfolio — zsh</div>
+            <button id="term-clear" class="term-mini-btn" type="button">CLEAR</button>
+          </div>
+          <div class="term-chips">
+            <button class="term-chip" data-cmd="whoami" type="button">whoami</button>
+            <button class="term-chip" data-cmd="ls flagship" type="button">ls flagship</button>
+            <button class="term-chip" data-cmd="cat certs" type="button">cat certs</button>
+            <button class="term-chip" data-cmd="cat exp" type="button">cat exp</button>
+            <button class="term-chip" data-cmd="cat edu" type="button">cat edu</button>
+            <button class="term-chip" data-cmd="gk --demo" type="button">gk --demo</button>
+            <button class="term-chip" data-cmd="contact" type="button">contact</button>
+            <button class="term-chip" data-cmd="help" type="button">help</button>
+          </div>
+          <div id="term-output" class="term-output" role="log" aria-live="polite"></div>
+          <form id="term-form" class="term-input-row" autocomplete="off">
+            <label for="term-input" class="term-prompt">gk@ghost-os:~$</label>
+            <input id="term-input" type="text" spellcheck="false" placeholder="type a command (e.g. help)" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="dossier" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 04 // OPERATOR DOSSIER ]</div>
+          <h2>Experience &amp; <span class="accent">Education</span></h2>
+        </div>
+        <div class="dossier-grid">
+          <div class="dossier-col">
+            <h3 class="col-title"><span class="accent">#</span> Experience</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-node"></div>
+                <div class="tl-date">MAY 2026 – PRESENT</div>
+                <h4>Cyber-Security &amp; Social Media Manager</h4>
+                <div class="tl-org">Bhairav Jewellers · Thane, India</div>
+                <p>Started as Cybersecurity Intern (May – Jul 2026), transitioned to managing cybersecurity posture, web security practices (bhairavjeweller.in), and digital presence. Subject of MMS Blackbook: <em>"A Study of Cybersecurity Practices at Bhairav Jewellers."</em></p>
+              </div>
+              <div class="tl-item">
+                <div class="tl-node"></div>
+                <div class="tl-date">SEP 2025 – MAR 2026</div>
+                <h4>Cybersecurity Intern</h4>
+                <div class="tl-org">InternCourse · Ref: IC26/10901</div>
+                <p>Hands-on vulnerability assessment, defensive security workflows, incident triage practice, and structured cybersecurity reporting across real-world scenarios.</p>
+              </div>
+            </div>
+          </div>
+          <div class="dossier-col">
+            <h3 class="col-title"><span class="accent">#</span> Education</h3>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-node cyan"></div>
+                <div class="tl-date">2025 – 2027</div>
+                <h4>MMS (Systems Specialization)</h4>
+                <div class="tl-org">H. &amp; G. H. Mansukhani Institute of Management</div>
+                <p>Master of Management Studies focusing on IT systems, enterprise architecture, governance, and applied cybersecurity research.</p>
+              </div>
+              <div class="tl-item">
+                <div class="tl-node cyan"></div>
+                <div class="tl-date">2021 – 2024</div>
+                <h4>B.Com (Banking &amp; Insurance)</h4>
+                <div class="tl-org">Mumbai University · SMT. CHM College, Ulhasnagar</div>
+                <p>Graduated with <strong>CGPI 7.71</strong>. Strong BFSI domain literacy supporting RBI CSF, financial API security, and brand-defense research.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 05 // CREDENTIALS &amp; SIGNALS ]</div>
+          <h2>Certifications &amp; <span class="accent">Recognition</span></h2>
+        </div>
+        <div class="certs-grid">
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">CRITICAL INFRA</div><h4>OPSWAT ICIP</h4><p>Introduction to Critical Infrastructure Protection — ICS/OT &amp; enterprise defense fundamentals.</p></div>
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">AI &amp; MCP // MAR 2026</div><h4>Anthropic Claude API &amp; MCP Advanced Topics</h4><p>Advanced Model Context Protocol architecture, tool boundaries, and agentic AI workflows.</p></div>
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">OFFENSIVE BASICS</div><h4>Ethical Hacking</h4><p>Internshala &amp; Scholiverse certification covering web security, reconnaissance, and exploitation fundamentals.</p></div>
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">OPEN SOURCE</div><h4>awesome-ai-security-tools</h4><p>SHURI (<code>shuri-mcp-security</code>) listed in <code>scadastrangelove/awesome-ai-security-tools</code> (PR #435 merged).</p></div>
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">MCP DIRECTORY</div><h4>Glama MCP Approved (7 Servers)</h4><p>S.H.I.E.L.D. AI, V.A.L.K.Y.R.I.E., O.D.I.N., H.E.I.M.D.A.L.L., A.E.G.I.S., B.I.F.R.O.S.T., and V.I.S.I.O.N.</p></div>
+          <div class="cert-card tilt-card" data-tilt><div class="cert-tag">PUBLICATION</div><h4>Zenodo IEEE Paper</h4><p>Published research paper with permanent DOI: <code>10.5281/zenodo.25284512</code>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="comms" class="section">
+      <div class="container">
+        <div class="comms-card tilt-card" data-tilt>
+          <div class="eyebrow">[ 06 // OPEN CHANNEL ]</div>
+          <h2>Let's Build <span class="accent">Secure Systems</span></h2>
+          <p class="comms-desc">
+            Available from <strong>February 2027</strong> for <strong>Remote / WFH full-time</strong> Cybersecurity Researcher, AppSec, SOC, or AI Security roles (no internships).
+            Open to collaborating on MCP security, open-source audits, and defensive tooling.
+          </p>
+          <div class="comms-actions">
+            <a href="mailto:kukrejaagirish@gmail.com" class="btn btn-primary">kukrejaagirish@gmail.com</a>
+            <button id="copy-email" class="btn btn-ghost" type="button">Copy Email</button>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/kukrejaagirish" target="_blank" rel="noopener" class="social-pill">GitHub</a>
+            <a href="https://www.linkedin.com/in/girish-ramesh-kukreja-a12b37365" target="_blank" rel="noopener" class="social-pill">LinkedIn</a>
+            <a href="https://hashnode.com/@kukrejagirish" target="_blank" rel="noopener" class="social-pill">Hashnode</a>
+            <a href="https://pypi.org/project/gk-lang/" target="_blank" rel="noopener" class="social-pill">PyPI (gk-lang)</a>
+            <a href="https://zenodo.org/records/25284512" target="_blank" rel="noopener" class="social-pill">Zenodo DOI</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2027 Girish Ramesh Kukreja (GK) · Cybersecurity Researcher</span>
+      <span class="footer-meta">Three.js WebGL · Thane, Maharashtra, India</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
