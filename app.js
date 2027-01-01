@@ -90,7 +90,7 @@ window.addEventListener('load',init3D);
 // FX toggle + Toast + Mobile nav
 const fxToggle=document.getElementById('fx-toggle'),toastEl=document.getElementById('toast');let toastTimer=null;
 const showToast=m=>{toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2200)};
-fxToggle.addEventListener('click',()=>{threatMode=!threatMode;document.body.classList.toggle('threat-mode',threatMode);update3DColors(threatMode);if(window.__setGlobeThreat)window.__setGlobeThreat(threatMode);fxToggle.textContent=threatMode?'DEF':'FX';showToast(threatMode?'THREAT MODE ENGAGED':'DEFENSE MODE RESTORED')});
+fxToggle.addEventListener('click',()=>{threatMode=!threatMode;document.body.classList.toggle('threat-mode',threatMode);update3DColors(threatMode);fxToggle.textContent=threatMode?'DEF':'FX';showToast(threatMode?'THREAT MODE ENGAGED':'DEFENSE MODE RESTORED')});
 const menuToggle=document.getElementById('menu-toggle'),navLinks=document.getElementById('nav-links');
 menuToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
 navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
@@ -100,7 +100,7 @@ const canHover=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 function attachTilt(el){
   if(prefersReduced||!canHover||el.dataset.tiltBound)return;
   el.dataset.tiltBound='1';
-  const maxRot=el.classList.contains('globe-shell')?3.2:el.classList.contains('holo-frame')?9:7.5;
+  const maxRot=el.classList.contains('holo-frame')?9:7.5;
   el.addEventListener('pointerenter',()=>{el.classList.add('is-tilting')});
   el.addEventListener('pointermove',e=>{
     const r=el.getBoundingClientRect();
@@ -142,7 +142,7 @@ const PROJECTS=[
   {name:'EDITH',cat:'red-re',catLabel:'RED TEAM / RE',badge:'EASM',desc:'External Attack Surface Management & rogue asset recon engine using CT logs, DNS takeover sentinel & EEI™ scoring.',tags:['CT Logs','DNSSEC','13/13 Tests'],github:'https://github.com/kukrejaagirish/edith-attack-surface-defense'},
   {name:'FRIDAY',cat:'soc-dfir',catLabel:'SOC / DFIR',badge:'SOAR',desc:'Autonomous SOC incident response & threat correlation copilot with APT29 emulation, CEF ingestor & CERT-In 6h scorecard.',tags:['SOAR','MTTD 2.4s','MTTC 0.94s'],github:'https://github.com/kukrejaagirish/friday-soc-incident-response'},
   {name:'ARGUS',cat:'red-re',catLabel:'RED TEAM / RE',badge:'AD GRAPH',desc:'Active Directory & identity threat graph engine auditing Kerberoasting, DCSync, Shadow Admins & GPO hardening.',tags:['Kerberos','Tier-0','13/13 Tests'],github:'https://github.com/kukrejaagirish/argus-identity-defense'},
-  {name:'VERONICA',cat:'soc-dfir',catLabel:'SOC / DFIR',badge:'ANTI-RANSOM',desc:'Ransomware canary trap, process memory lockdown, shadow copy protection (T1490) & host isolation DFIR engine.',tags:['Canary','DFIR','T1490'],github:'https://github.com/kukrejaagirish/veronica-ransomware-defense'},
+  {name:'VERONICA',cat:'soc-dfir',catLabel:'SOC / DFIR',badge:'ANTI-RANSOM',desc:'Ransomware canary trap, process memory lockdown, shadow copy protection (T1490) & host isolation DFIR engine.',tags:['Canary','DFIR','T1490'],github:'https://github.com/kukrejaagirish/veronica-ransware-defense'},
   {name:'WARMACHINE',cat:'soc-dfir',catLabel:'SOC / DFIR',badge:'eBPF / DDoS',desc:'L7 DDoS mitigation, eBPF XDP threat blocker & adaptive JA3/JA4 rate limiting engine (MTTM 0.38ms, 99.4/100).',tags:['HTTP/2 Rapid Reset','eBPF','JA4'],github:'https://github.com/kukrejaagirish/warmachine-ddos-defense'},
   {name:'HOMER',cat:'red-re',catLabel:'RED TEAM / RE',badge:'WEB3 SEC',desc:'Smart contract security, EVM reentrancy (SWC-107), DeFi flashloan oracle guard & access control auditor.',tags:['EVM','DeFi','SWC-107'],github:'https://github.com/kukrejaagirish/homer-smart-contract-defense',hashnode:'https://girishkukreja.hashnode.dev/how-a-single-unchecked-external-call-or-spot-reserve-read-drains-a-defi-protocol-and-how-homer-catches-it-pre-deploy'},
   {name:'AEGIS Enterprise',cat:'soc-dfir',catLabel:'SOC / DFIR',badge:'THREAT INTEL',desc:'Enterprise cyber defense & CT log phishing detector combined with Cloud IAM escalation & Fintech webhook tamper defense.',tags:['CT Logs','Cloud IAM','Fintech'],github:'https://github.com/kukrejaagirish/aegis-enterprise-security'},
