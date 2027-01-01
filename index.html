@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="effects3d.css" />
 </head>
 <body>
   <div id="boot-screen" class="boot-screen" aria-hidden="true">
@@ -38,6 +39,7 @@
       <a href="#hero" class="brand"><span class="brand-glyph">&gt;_</span><span class="brand-text">GK<span class="accent">://</span>SEC</span></a>
       <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
         <a href="#flagship">Flagship</a>
+        <a href="#globe">Globe</a>
         <a href="#arsenal">Arsenal</a>
         <a href="#terminal">Terminal</a>
         <a href="#dossier">Dossier</a>
@@ -45,7 +47,7 @@
         <a href="#comms">Comms</a>
       </nav>
       <div class="nav-actions">
-        <span class="status-pill" title="Available for remote full-time cybersecurity roles from February 2027"><span class="pulse-dot"></span><span>FEB 2027</span></span>
+        <span class="status-pill" title="Open to remote full-time cybersecurity roles"><span class="pulse-dot"></span><span>OPEN TO ROLES</span></span>
         <button id="fx-toggle" class="icon-btn" type="button" title="Toggle Threat Mode / Pulse">FX</button>
         <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Toggle Menu">≡</button>
       </div>
@@ -158,10 +160,56 @@
       </div>
     </section>
 
+    <section id="globe" class="section globe-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">[ 02 // GLOBAL THREAT SURFACE ]</div>
+          <h2>Interactive 3D <span class="accent">Threat Globe</span></h2>
+          <p class="section-sub">Drag to spin, hover or tap a node to inspect live research domains and defense coverage mapped from Thane, India.</p>
+        </div>
+        <div class="globe-shell tilt-card" data-tilt>
+          <div class="globe-stage">
+            <canvas id="threat-globe" class="threat-globe-canvas" aria-label="Interactive 3D threat globe mapping cybersecurity research nodes"></canvas>
+            <div id="globe-tooltip" class="globe-tooltip" hidden></div>
+            <div class="globe-hint">DRAG TO ROTATE · TAP NODE TO INSPECT</div>
+          </div>
+          <aside class="globe-hud">
+            <div class="hud-row">
+              <span class="hud-label">STATUS</span>
+              <span class="hud-val live" id="globe-mode-label">DEFENSE TELEMETRY</span>
+            </div>
+            <div class="globe-node-card" id="globe-node-card">
+              <div class="node-kicker" id="node-region">HQ // INDIA</div>
+              <h3 id="node-title">Thane / Mumbai HQ</h3>
+              <p id="node-desc">Primary research base for gk-lang, GHOST OS, and agentic AI / MCP security defense engines.</p>
+              <div class="node-meta">
+                <span id="node-coords">19.20° N, 72.97° E</span>
+                <span id="node-module">gk-lang · GHOST OS</span>
+              </div>
+            </div>
+            <div class="globe-filters">
+              <button class="globe-chip active" data-focus="hq" type="button">HQ</button>
+              <button class="globe-chip" data-focus="mcp" type="button">MCP</button>
+              <button class="globe-chip" data-focus="bfsi" type="button">BFSI</button>
+              <button class="globe-chip" data-focus="satcom" type="button">SATCOM</button>
+              <button class="globe-chip" data-focus="soc" type="button">SOC</button>
+              <button class="globe-chip" data-focus="cloud" type="button">CLOUD</button>
+            </div>
+            <div class="globe-mini-stats">
+              <div><strong id="globe-node-count">9</strong><span>Nodes</span></div>
+              <div><strong id="globe-arc-count">10</strong><span>Arcs</span></div>
+              <div><strong>60 FPS</strong><span>3D Core</span></div>
+            </div>
+            <button id="globe-reset" class="btn btn-ghost globe-reset-btn" type="button">Reset View</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <section id="arsenal" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">[ 02 // COMPLETE ARSENAL ]</div>
+          <div class="eyebrow">[ 03 // COMPLETE ARSENAL ]</div>
           <h2>Security Engines &amp; <span class="accent">Projects</span></h2>
           <p class="section-sub">Filter by domain or search any engine, standard, or tech stack.</p>
         </div>
@@ -187,7 +235,7 @@
     <section id="terminal" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">[ 03 // INTERACTIVE SHELL ]</div>
+          <div class="eyebrow">[ 04 // INTERACTIVE SHELL ]</div>
           <h2>Cyber <span class="accent">Terminal</span></h2>
           <p class="section-sub">Run commands directly or tap a quick payload below.</p>
         </div>
@@ -219,7 +267,7 @@
     <section id="dossier" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">[ 04 // OPERATOR DOSSIER ]</div>
+          <div class="eyebrow">[ 05 // OPERATOR DOSSIER ]</div>
           <h2>Experience &amp; <span class="accent">Education</span></h2>
         </div>
         <div class="dossier-grid">
@@ -268,7 +316,7 @@
     <section id="certs" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">[ 05 // CREDENTIALS &amp; SIGNALS ]</div>
+          <div class="eyebrow">[ 06 // CREDENTIALS &amp; SIGNALS ]</div>
           <h2>Certifications &amp; <span class="accent">Recognition</span></h2>
         </div>
         <div class="certs-grid">
@@ -288,10 +336,10 @@
     <section id="comms" class="section">
       <div class="container">
         <div class="comms-card tilt-card" data-tilt>
-          <div class="eyebrow">[ 06 // OPEN CHANNEL ]</div>
+          <div class="eyebrow">[ 07 // OPEN CHANNEL ]</div>
           <h2>Let's Build <span class="accent">Secure Systems</span></h2>
           <p class="comms-desc">
-            Available from <strong>February 2027</strong> for <strong>Remote / WFH full-time</strong> Cybersecurity Researcher, AppSec, SOC, or AI Security roles (no internships).
+            Open to <strong>Remote / WFH full-time</strong> Cybersecurity Researcher, AppSec, SOC, or AI Security roles (no internships).
             Open to collaborating on MCP security, open-source audits, and defensive tooling.
           </p>
           <div class="comms-actions">
@@ -320,5 +368,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="globe3d.js" defer></script>
 </body>
 </html>
